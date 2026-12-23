@@ -30,7 +30,7 @@ public class PacmanGameApplication implements IGameLogic {
 		// Read scene
 		objects = PacmanSceneReader.readScene("resources/scenes/second.txt");
 		
-		player = GameObjects.findAll(objects, PacmanPlayer.class).getFirst();
+		player = GameObjects.findAll(objects, PacmanPlayer.class).get(0);
 	}
 	
 	public void handleInput(EInputType input) {

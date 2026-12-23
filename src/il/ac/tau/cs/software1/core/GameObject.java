@@ -37,7 +37,7 @@ public abstract class GameObject {
 
 	// Adds the given component to this object
 	public void addComponent(IComponent component) {
-		components.addLast(component);
+		components.add(component);
 	}
 
 	// Returns the first component of this object (in the order in which the

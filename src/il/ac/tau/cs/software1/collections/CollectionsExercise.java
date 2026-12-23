@@ -22,6 +22,9 @@ public class CollectionsExercise {
 		for (Map<Character, Set<String>> map : mapsList) {
 			for (Map.Entry<Character, Set<String>> entry : map.entrySet()) {
 				char c = entry.getKey();
+				// We want characters with empty sets to be 0
+				maxCounts.putIfAbsent(c, 0);
+
 				for (String s : entry.getValue()) {
 					int count = counts.computeIfAbsent(c, k -> new HashMap<>()).merge(s, 1, Integer::sum);
 
